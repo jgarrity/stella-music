@@ -1,0 +1,62 @@
+{
+  "artist": {
+    "name": "Stella",
+    "tagline": "Songs written at the kitchen table, recorded in a bedroom closet.",
+    "bio": [
+      "Stella writes songs about the small, specific moments that end up meaning everything: the drive home, the friend who moved away, the night you finally said it out loud.",
+      "She has been writing since she was old enough to reach the piano, and is recording her first full collection now. This site is where the songs live while they grow up."
+    ],
+    "influences": ["Phoebe Bridgers", "Maggie Rogers", "Joni Mitchell", "boygenius"],
+    "photo": ""
+  },
+  "release": {
+    "title": "First Light",
+    "type": "Debut EP",
+    "status": "Coming 2027",
+    "cover": "art/cover.svg",
+    "blurb": "Four songs about leaving, staying, and the long drive in between.",
+    "tracks": [
+      {
+        "title": "First Light",
+        "file": "audio/01-first-light.mp3",
+        "note": "Written at 5am the morning after a sleepover. The first song that felt like mine.",
+        "lyrics": "Sample lyrics go here.\nEach line on its own line.\n\nA blank line starts a new verse.",
+        "credits": "Written by Stella. Produced by Stella."
+      },
+      {
+        "title": "Paper Planes",
+        "file": "audio/02-paper-planes.mp3",
+        "note": "A song for a friend who moved three states away.",
+        "lyrics": "",
+        "credits": "Written by Stella."
+      },
+      {
+        "title": "Kitchen Floor",
+        "file": "audio/03-kitchen-floor.mp3",
+        "note": "Recorded live in one take. The dog is audible at 2:14 in the real version.",
+        "lyrics": "",
+        "credits": "Written by Stella."
+      },
+      {
+        "title": "Northbound",
+        "file": "audio/04-northbound.mp3",
+        "note": "The closer. Best heard in a car at night.",
+        "lyrics": "",
+        "credits": "Written by Stella."
+      }
+    ]
+  },
+  "inProgress": [
+    { "title": "Glass House", "stage": "Demo", "note": "Piano and voice so far. Trying a version with strings.", "updated": "Dec 2026", "file": "audio/demo-glass-house.mp3" },
+    { "title": "Untitled (voice memo)", "stage": "Writing", "note": "A chorus hummed into a phone between classes. No verses yet.", "updated": "Nov 2026", "file": "audio/demo-untitled-voice-memo.mp3" },
+    { "title": "Saltwater", "stage": "Recording", "note": "Vocals done. Guitars this weekend.", "updated": "Dec 2026", "file": "" },
+    { "title": "Porch Light", "stage": "Mixing", "note": "Almost there. Deciding how loud the harmonies should be.", "updated": "Nov 2026", "file": "" }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "" },
+    { "label": "Spotify", "url": "" },
+    { "label": "Apple Music", "url": "" },
+    { "label": "YouTube", "url": "" }
+  ],
+  "contact": "booking@example.com"
+}
