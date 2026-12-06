@@ -7,18 +7,18 @@
 <meta name="description" content="Songs, demos, and the debut EP from Stella.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: intimate, late-night, handmade — a bedroom-recording artist, not a label campaign.
-   IDEA: the page behaves like a record sleeve and its liner notes.
+/* VOICE: bright, hopeful, a little playful — a 14-year-old songwriter's first record.
+   IDEA: the page behaves like a record sleeve and its liner notes, under a morning sky.
    PICTURE: the EP sleeve with the vinyl sliding out; the record spins while music plays.
-   COLOUR and TYPE: midnight teal field, blush ink, one coral accent; Young Serif + Figtree.
+   COLOUR and TYPE: pastel dawn sky, white bands, plum ink, coral star accent; soft Fraunces + Figtree.
    LAYOUT: sleeve hero, tracklist liner notes, works-in-progress board, about, links, sticky player. */
-:root{color-scheme:dark;--bg:#0f2a2e;--deep:#0a1e20;--ink:#f4d9d0;--soft:#bfa9a2;--line:rgba(244,217,208,.16);--coral:#ff5a4e;--card:rgba(244,217,208,.05)}
+:root{color-scheme:light;--bg:#fffaf5;--deep:#eef7fd;--ink:#2b2a4a;--soft:#6a6787;--line:rgba(43,42,74,.12);--coral:#ff6b5b;--card:#ffffff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
-h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
 h2{font-size:clamp(32px,4.4vw,48px)}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -33,8 +33,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:rgba(15,42,46,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .mark{font-family:"Young Serif",serif;font-size:24px;text-decoration:none}
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:rgba(255,250,245,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .mark{font-family:Fraunces,serif;font-variation-settings:"SOFT" 100;font-weight:700;font-size:24px;text-decoration:none;color:var(--coral)}
 .nav ul{display:flex;gap:clamp(12px,2.5vw,28px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
 .nav ul a{text-decoration:none;color:var(--soft);font-weight:500}
 .nav ul a:hover{color:var(--ink)}
@@ -51,17 +51,17 @@ button{font:inherit;color:inherit;cursor:pointer}
 </nav>
 
 <style>
-.hero{position:relative;background:radial-gradient(120% 90% at 75% 30%,#1d4448 0%,var(--bg) 55%,var(--deep) 100%);overflow:hidden}
+.hero{position:relative;background:radial-gradient(2px 2px at 12% 22%,#fff 99%,transparent),radial-gradient(3px 3px at 46% 12%,#fff 99%,transparent),radial-gradient(2px 2px at 88% 18%,#fff 99%,transparent),radial-gradient(3px 3px at 30% 70%,#fff 99%,transparent),radial-gradient(60% 50% at 75% 40%,rgba(255,226,150,.55),transparent 70%),linear-gradient(180deg,#cfeafc 0%,#fde3ec 62%,var(--bg) 100%);overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center;min-height:min(78vh,720px)}
 .hero h1{font-size:clamp(64px,11vw,148px);letter-spacing:-.01em}
-.hero .tag{font-size:clamp(18px,2vw,21px);max-width:28ch;margin:18px 0 28px;color:var(--soft)}
-.status{display:inline-block;padding:4px 12px;border:1px solid var(--coral);color:var(--coral);border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
-.cta{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 24px 0 8px;border:0;border-radius:99px;background:var(--coral);color:#1a0a08;font-weight:700;font-size:17px}
-.cta .ic{width:38px;height:38px;border-radius:50%;background:#1a0a08;color:var(--coral);display:grid;place-items:center}
+.hero .tag{font-size:clamp(18px,2vw,21px);max-width:28ch;margin:18px 0 28px;color:var(--ink);opacity:.8}
+.status{display:inline-block;padding:4px 12px;border:0;background:#fff;color:var(--coral);box-shadow:0 2px 10px rgba(255,107,91,.18);border-radius:99px;font-size:14px;font-weight:700;margin-bottom:18px}
+.cta{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 24px 0 8px;border:0;border-radius:99px;background:var(--coral);color:#fff;font-weight:700;font-size:17px;box-shadow:0 10px 24px rgba(255,107,91,.35)}
+.cta .ic{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--coral);display:grid;place-items:center}
 .stage{position:relative;aspect-ratio:1.45/1;width:100%}
 .sleeve,.vinyl{position:absolute;top:50%;width:68%;aspect-ratio:1;transform:translateY(-50%)}
-.sleeve{left:0;z-index:2;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06);background:var(--deep) center/cover}
-.vinyl{left:30%;z-index:1;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 2px,#1b1b1b 2px 3px);box-shadow:0 24px 50px rgba(0,0,0,.5);transition:left .9s cubic-bezier(.2,.8,.2,1)}
+.sleeve{left:0;z-index:2;border-radius:6px;box-shadow:0 30px 60px rgba(43,42,74,.22),0 0 0 1px rgba(255,255,255,.6);background:var(--deep) center/cover}
+.vinyl{left:30%;z-index:1;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 2px,#1b1b1b 2px 3px);box-shadow:0 24px 50px rgba(43,42,74,.3);transition:left .9s cubic-bezier(.2,.8,.2,1)}
 .vinyl::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 40deg,rgba(255,255,255,.09) 60deg,transparent 80deg 220deg,rgba(255,255,255,.06) 240deg,transparent 260deg)}
 .vinyl .label{position:absolute;inset:33%;border-radius:50%;background:var(--coral) center/cover;box-shadow:inset 0 0 0 6px rgba(0,0,0,.15)}
 .vinyl .label::after{content:"";position:absolute;inset:44%;border-radius:50%;background:var(--bg)}
@@ -88,16 +88,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .record{background:var(--deep)}
 .record .wrap{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.record .cover{width:100%;aspect-ratio:1;border-radius:4px;box-shadow:0 20px 50px rgba(0,0,0,.4);display:block}
+.record .cover{width:100%;aspect-ratio:1;border-radius:6px;box-shadow:0 20px 50px rgba(43,42,74,.18);display:block}
 .record .meta{margin-top:18px}
-.record .meta b{display:block;font-family:"Young Serif",serif;font-size:26px;font-weight:400}
+.record .meta b{display:block;font-family:Fraunces,serif;font-variation-settings:"SOFT" 100;font-size:26px;font-weight:600}
 .tracks{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
 .trk{border-bottom:1px solid var(--line)}
 .trk-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto 44px;align-items:center;gap:12px;width:100%;min-height:64px;padding:8px 0;background:none;border:0;text-align:left}
 .trk-row .n{font-variant-numeric:tabular-nums;color:var(--soft);text-align:center}
 .trk-row .t{font-size:19px;font-weight:500}
 .trk-row .d{color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
-.trk-row .more{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center;transition:transform .2s}
+.trk-row .more{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;transition:transform .2s}
 .trk.open .more{transform:rotate(45deg)}
 .trk.now .t,.trk.now .n{color:var(--coral)}
 .trk-notes{display:none;padding:0 0 22px 56px;color:var(--soft)}
@@ -124,9 +124,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .prog-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
 .stages{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0;font-size:14px}
-.stages li{padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--soft)}
+.stages li{padding:4px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);color:var(--soft)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 20px rgba(43,42,74,.06);padding:20px;display:flex;flex-direction:column;gap:12px}
 .card h3{font-size:24px}
 .card p{margin:0;color:var(--soft)}
 .meter{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
@@ -134,7 +134,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .meter i.on{background:var(--coral)}
 .card .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;font-size:14px}
 .card .stg{font-weight:700;color:var(--ink)}
-.mini{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;display:inline-flex;align-items:center;gap:8px;font-weight:500}
+.mini{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--bg);display:inline-flex;align-items:center;gap:8px;font-weight:500}
 .mini:hover{border-color:var(--coral)}
 .mini.now{border-color:var(--coral);color:var(--coral)}
 </style>
@@ -154,11 +154,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .about{background:var(--deep)}
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
-.portrait{aspect-ratio:4/5;border-radius:14px;background:radial-gradient(80% 60% at 50% 30%,#2b5a5e,var(--bg));display:grid;place-items:center;color:var(--soft);font-size:14px;overflow:hidden}
-.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(180deg,#cfeafc,#fde3ec);display:grid;place-items:center;color:var(--soft);font-size:14px;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
 .about p{font-size:18px;max-width:58ch}
 .infl{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}
-.infl li{padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:15px}
+.infl li{padding:6px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);font-size:15px}
 @media(max-width:760px){.about .wrap{grid-template-columns:1fr}.portrait{max-width:360px;aspect-ratio:1}}
 </style>
 <section class="band about" id="about">
@@ -176,7 +176,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <style>
 .links .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px}
 .lk{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:20px 0 0;padding:0}
-.lk a,.lk span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);text-decoration:none;font-weight:500}
+.lk a,.lk span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:#fff;text-decoration:none;font-weight:500}
 .lk a:hover{border-color:var(--coral);color:var(--coral)}
 .lk span{opacity:.5}
 footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--soft);font-size:14px}
@@ -187,13 +187,13 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--s
       <h2>Listen &amp; follow</h2>
       <ul class="lk" id="lk"></ul>
     </div>
-    <p class="muted" style="margin:0">Contact: <span id="contact" style="color:var(--ink)"></span></p>
+    <p class="muted" style="margin:0">Contact (run by her family): <span id="contact" style="color:var(--ink)"></span></p>
   </div>
 </section>
 <footer><div class="wrap">© <span id="yr"></span> <span id="footName">Stella</span>. All songs belong to the artist.</div></footer>
 
 <style>
-.player{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:10px max(3vw,12px) calc(10px + env(safe-area-inset-bottom));background:rgba(10,30,32,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:10px max(3vw,12px) calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);backdrop-filter:blur(12px);box-shadow:0 -6px 24px rgba(43,42,74,.08);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
 .player.show{transform:none}
 .player img{width:52px;height:52px;border-radius:4px;display:block}
 .p-mid{display:grid;gap:4px}
@@ -203,11 +203,11 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--s
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:20px;background:transparent}
 input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--coral) var(--p,0%),var(--line) var(--p,0%))}
 input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--coral) var(--p,0%),var(--line) var(--p,0%))}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--ink);margin-top:-5px}
-input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:var(--ink)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--coral);margin-top:-5px}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:var(--coral)}
 .p-ctl{display:flex;gap:4px;align-items:center}
 .p-ctl button{width:44px;height:44px;border-radius:50%;border:0;background:none;font-size:16px}
-.p-ctl .pp{background:var(--ink);color:var(--deep);width:48px;height:48px}
+.p-ctl .pp{background:var(--coral);color:#fff;width:48px;height:48px}
 @media(max-width:560px){.player img{display:none}.p-ctl .sk{display:none}}
 </style>
 <div class="player" id="player" role="region" aria-label="Music player">
